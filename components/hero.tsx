@@ -19,7 +19,7 @@ export default function Hero() {
             Missed-Call Backup for Septic Companies
           </span>
           <h1 className="text-4xl font-medium tracking-tighter mx-auto md:text-6xl text-pretty bg-linear-to-b from-sky-800 dark:from-sky-100 to-foreground dark:to-foreground bg-clip-text text-transparent">
-            When You Miss a Septic Call, They Call the Next Truck on Google.
+            When You Miss an Emergency Call, They Call the Next Truck on Google.
           </h1>
           <p className="max-w-2xl text-lg mx-auto text-muted-foreground text-balance">
 When your crew is out on a pump truck or closed after 5 PM, Synq answers the calls you miss, grabs the homeowner's address and issue, and puts the job straight on your calendar.          </p>
