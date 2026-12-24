@@ -13,7 +13,7 @@ const Footer = () => {
   const socialLinks = [
     {
       name: "LinkedIn",
-      href: "https://linkedin.com/in/your-profile", // Update this later
+      href: "https://www.linkedin.com/in/kapil-paudel-1a6a15446/", // Update this later
       icon: LinkedInLogoIcon,
     },
     {
@@ -80,7 +80,7 @@ const Footer = () => {
                   >
                     <Link
                       href={social.href}
-                      target="_blank"
+                      target={social.href.startsWith("mailto:") ? undefined : "_blank"}
                       rel="noopener noreferrer"
                       aria-label={social.name}
                     >
