@@ -19,7 +19,7 @@ export default function ThemeSwitcher() {
   };
 
   return (
-    <Button variant="ghost" size="icon" onClick={handleClick}>
+    <Button variant="ghost" size="icon" onClick={handleClick} aria-label="Toggle theme">
       {svg}
     </Button>
   );
