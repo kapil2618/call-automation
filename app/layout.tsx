@@ -9,6 +9,9 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "https://call-automation-ochre.vercel.app/",
+  },
   title: "Synq — Missed-Call Backup for Septic Companies",
   description:
     "Simple missed-call backup for septic companies. Answers calls when you're on a truck or closed after 5 PM and books jobs straight onto your calendar. Flat $199/month.",
